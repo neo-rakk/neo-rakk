@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="218" viewBox="0 0 1200 218" role="img" aria-labelledby="t d">
+<title id="t">NOMADE Community</title><desc id="d">Your memory. Your infrastructure. Any AI.</desc>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#0c1722"/><stop offset="1" stop-color="#173a40"/></linearGradient></defs>
+<rect width="1200" height="218" rx="14" fill="url(#b)"/>
+<path d="M34 30V188" stroke="#61d6c9" stroke-width="3"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="62" y="48" font-size="12" letter-spacing="3.5" fill="#61d6c9">01 / FLAGSHIP OPEN-SOURCE PROJECT</text><text x="60" y="113" font-size="58" font-weight="700" letter-spacing="7" fill="#f0f6fc">NOMADE</text><text x="62" y="151" font-size="20" fill="#d1e5e7">Your memory. Your infrastructure. Any AI.</text><text x="62" y="183" font-size="13" letter-spacing="1.4" fill="#9fbfc4">MCP  /  CONTEXT ENGINE  /  MARKDOWN  /  SELF-HOSTED</text><text x="1158" y="182" font-size="13" text-anchor="end" letter-spacing="1" fill="#61d6c9">EXPLORE PROJECT →</text></g>
+<g stroke="#6bcbbf" stroke-width="1.5" fill="none"><path d="M970 44 1080 110 970 176 860 110Z" stroke-opacity=".55"/><path d="M970 44V176M860 110H1080" stroke-opacity=".5"/><circle cx="970" cy="110" r="24" fill="#16323a"/><circle cx="970" cy="44" r="8" fill="#61d6c9"/><circle cx="1080" cy="110" r="8" fill="#61d6c9"/><circle cx="970" cy="176" r="8" fill="#61d6c9"/><circle cx="860" cy="110" r="8" fill="#61d6c9"/></g>
+</svg>

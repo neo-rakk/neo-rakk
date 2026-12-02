@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="t d">
+<title id="t">NEORAK — Build beyond boundaries</title><desc id="d">AI infrastructure, connected systems and open source.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080f1c"/><stop offset="1" stop-color="#14273a"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#58dccb"/><stop offset="1" stop-color="#7fa6ff"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#9cb8dc" stroke-opacity=".065"/></pattern>
+</defs>
+<rect width="1200" height="330" rx="16" fill="url(#bg)"/><rect width="1200" height="330" rx="16" fill="url(#grid)"/>
+<path d="M40 54h66" stroke="url(#accent)" stroke-width="3"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="40" y="39" font-size="12" letter-spacing="4" fill="#9aafc6">INDEPENDENT BUILDER / OPEN SOURCE</text>
+<text x="40" y="155" font-size="88" font-weight="700" letter-spacing="8" fill="#f1f6ff">NEO<tspan fill="#61d6c9">RAK</tspan></text>
+<text x="44" y="202" font-size="24" font-weight="500" fill="#e3eef9" letter-spacing="1">Build beyond boundaries.</text>
+<text x="44" y="243" font-size="16" letter-spacing="1.2" fill="#9aafc6">AI INFRASTRUCTURE  /  CONNECTED SYSTEMS  /  AUTOMATION</text>
+<text x="44" y="296" font-size="12" letter-spacing="2" fill="#61d6c9">@neo-rakk</text>
+<text x="1154" y="296" text-anchor="end" font-size="12" letter-spacing="2" fill="#9aafc6">DESIGN · BUILD · CONNECT</text>
+</g>
+<g transform="translate(945 155)" fill="none" stroke-linejoin="round">
+<circle r="118" stroke="#526b87" stroke-opacity=".5" stroke-dasharray="2 8"/>
+<path d="M-108 0 0-108 108 0 0 108Z" stroke="#506b88" stroke-width="1.5"/>
+<path d="M-76 0 0-76 76 0 0 76Z" stroke="url(#accent)" stroke-width="2"/>
+<path d="M-76 0H76M0-76V76M-108 0H-76M76 0H108M0-108V-76M0 76V108" stroke="#79bcd3" stroke-opacity=".6"/>
+<path d="M-36 36V-36L36 36V-36" stroke="url(#accent)" stroke-width="8" stroke-linecap="square"/>
+<g fill="#61d6c9" stroke="#101d2d" stroke-width="3"><circle cy="-76" r="6"/><circle cx="76" r="6"/><circle cy="76" r="6"/><circle cx="-76" r="6"/></g>
+<g fill="#7fa6ff"><circle cy="-108" r="3"/><circle cx="108" r="3"/><circle cy="108" r="3"/><circle cx="-108" r="3"/></g>
+</g></svg>
